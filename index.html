@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Just 10 Minutes – beat "can't be bothered" days</title>
+<meta name="description" content="Can't get started? Pick one small thing, press Start and do just 10 minutes. Free music, a countdown coach, streaks and a brag card to share.">
+<link rel="canonical" href="https://just10minutes.app/"><meta name="theme-color" content="#ff6b35">
+<meta property="og:type" content="website"><meta property="og:url" content="https://just10minutes.app/"><meta property="og:title" content="Just 10 Minutes – I'll play the music, you move"><meta property="og:description" content="Beat 'can't be bothered' moods. Pick a 10-minute starter, press Start, feel proud."><meta property="og:image" content="https://just10minutes.app/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/app.css?v=15">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Just 10 Minutes","url":"https://just10minutes.app/","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0"}}</script>
+</head><body>
+<header class="top"><a href="/" class="logo">⏱️ Just <b>10</b> Minutes</a><nav class="tabs"><button class="tab on" data-t="do">⏱️ Do</button><button class="tab" data-t="music">🎧 Music</button></nav><button id="lvlPill" class="pill lvp" aria-label="level">🥔 Lv1</button><button id="badgeBtn" class="pill" aria-label="badges">🏅 <span id="bCount">0</span></button><span id="streakPill" class="pill">🔥 0</span></header>
+<main id="app">
+<section id="v-home" class="view">
+ <div id="instBox" class="card inst hidden"></div>
+ <button id="boredBtn" class="btn bored">😩 I can't be bothered<small>Fine. I'll pick something easy + a banger. Just press go.</small></button>
+ <h1>What do you want to get done today?</h1>
+ <p class="sub">Pick one small thing. Just 10 minutes. That's it.</p>
+ <section id="landBox" class="card land hidden"></section>
+ <div id="challengeBox" class="challenge hidden"></div>
+ <section id="c21Box" class="card c21"></section>
+ <div id="tasks" class="grid"></div>
+ <div class="custom"><input id="customTask" maxlength="40" placeholder="Something else… (e.g. fold the washing)"><button id="customGo" class="btn sm">Go</button></div>
+ <section class="card tinyc" id="tinyBox"><h2>Tiny wins 😂</h2><p class="sub">Can't face 10 minutes? Do a 1-5 minute tiny win and brag like you climbed a mountain.</p><div id="tinyGrid" class="tgrid"></div></section>
+ <div class="ad-slot" aria-hidden="true"></div>
+ <section class="wins card"><h2>This week</h2><div id="weekStats" class="stats"></div></section>
+ <a class="low card" href="https://mentalhealthmusic.app/" target="_blank" rel="noopener">💙 Feeling low? Calm music at <b>mentalhealthmusic.app</b></a>
+ <section class="card" id="grpCard"><h2>👨‍👩‍👧 Group challenges</h2><p class="sub">Family, workmates, church or friends doing it together. Nickname only, no email.</p><div id="myGroups"></div>
+ <details><summary class="btn ghost wide">➕ Create a group</summary><div class="gform"><input id="gName" maxlength="40" placeholder="Group name (e.g. Smith Family Movers)"><input id="gNick" maxlength="20" placeholder="Your nickname"><div class="row"><label>Minutes a day <select id="gGoal"><option>10</option><option>15</option><option>20</option><option>30</option></select></label><label>Days <select id="gDays"><option>21</option><option selected>30</option><option>60</option></select></label></div><button id="gCreate" class="btn wide">Create &amp; get link</button><p id="gErr" class="cheer"></p></div></details></section>
+ <section class="card" id="remCard"><h2>⏰ Daily reminder</h2><p class="sub" id="remSub">A gentle nudge once a day. Optional.</p><div class="row"><input type="time" id="remTime" value="18:00"><button id="remOn" class="btn sm">Turn on</button><button id="remOff" class="btn sm ghost hidden">Turn off</button></div><p id="remMsg" class="cheer"></p></section>
+</section>
+<section id="v-prep" class="view hidden">
+ <button class="back" data-go="home">‹ Back</button>
+ <div id="chalPrep" class="challenge hidden"></div><div class="big-emoji" id="pEmoji"></div><h1 id="pTitle"></h1>
+ <ol id="pTips" class="tips"></ol>
+ <h2>How do you feel right now?</h2><div class="moods" id="moodBefore"></div>
+ <h2>How long?</h2><div class="seg" id="durSeg"><button data-d="1">1</button><button data-d="2">2</button><button data-d="3">3</button><button data-d="5">5</button><button data-d="10" class="on">10</button><button data-d="15">15</button><button data-d="20">20</button><button data-d="30">30</button></div><h2>Music</h2><div class="seg" id="musicSeg"><button data-m="up" class="on">🎉 Upbeat</button><button data-m="calm">🌿 Calm</button><button data-m="none">🔇 None</button></div>
+ <button id="startBtn" class="btn start">START<small id="startSub">Just 10 minutes. I'll play the music, you move.</small></button>
+ <p class="safety">⚠️ Move at your own pace. Stop if anything hurts. Check with your doctor if you have health issues. Not medical advice.</p>
+</section>
+<section id="v-run" class="view hidden">
+ <div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" class="bg"/><circle cx="60" cy="60" r="54" class="fg" id="ringFg"/></svg><div class="time" id="time">10:00</div></div>
+ <h2 id="rTask"></h2><p id="cheer" class="cheer">You've got this. Just start.</p>
+ <div class="now" id="nowPlaying"></div>
+ <div id="endBox" class="hidden"><button id="moreBtn" class="btn start">Keep going +10<small>Same task, same music</small></button><button id="endDone" class="btn ghost wide">I'm done 🎉</button></div><div class="row" id="runCtl"><button id="pauseBtn" class="btn sm">Pause</button><button id="skipBtn" class="btn sm ghost">Next song</button><button id="pickBtn" class="btn sm ghost">🎵 Pick song</button><button id="doneBtn" class="btn sm ghost">Finish early</button></div>
+</section>
+<section id="v-music" class="view hidden">
+ <h1>Music</h1><p class="sub">Just listen. No timer. Pick a mood, search, tap a song.</p>
+ <div id="mChips" class="chips"></div>
+ <div class="custom"><input id="mSearch" type="search" placeholder="Search songs…"><button id="mShufAll" class="btn sm">🔀 Shuffle</button></div>
+ <div class="row sleep"><span>😴 Sleep timer:</span><button data-s="0" class="btn sm ghost on">Off</button><button data-s="15" class="btn sm ghost">15m</button><button data-s="30" class="btn sm ghost">30m</button><button data-s="60" class="btn sm ghost">60m</button><span id="slLeft"></span></div><p id="mCount" class="sub"></p><div id="mList" class="slist"></div>
+</section>
+<section id="v-done" class="view hidden">
+ <div id="nudge" class="card nudge hidden"><b>Share your win, earn a badge 🏅</b><p class="sub">Friends who tap your link get a 1-tap start. Totally optional.</p><div class="row"><button id="nudgeGo" class="btn sm">📣 Share it</button><button id="nudgeNo" class="btn ghost sm">Maybe later</button></div></div>
+ <div class="big-emoji">🎉</div><h1>You did it!</h1><p class="sub" id="dSummary"></p>
+ <h2>How do you feel now?</h2><div class="moods" id="moodAfter"></div>
+ <p id="moodMsg" class="cheer"></p>
+ <canvas id="card" width="1080" height="1080"></canvas>
+ <div class="caprow"><label for="capSel">😂 Caption</label><select id="capSel"></select><button id="capShuf" class="btn sm ghost" aria-label="Shuffle caption">🔀 Shuffle</button></div>
+ <div class="row"><button id="shareBtn" class="btn">📣 Share my win</button><button id="dlBtn" class="btn ghost">Save image</button></div>
+ <div class="phbox"><div class="row"><label class="btn sm ghost">📷 Add my photo<input type="file" accept="image/*" capture="user" id="phSelf" hidden></label><label class="btn sm ghost" id="phBAl">🔁 Before + after<input type="file" accept="image/*" id="phBA" multiple hidden></label><button id="phClear" class="btn sm ghost hidden">✖ Remove photo</button></div><p id="phMsg" class="sub hidden"></p><p class="phnote">🔒 Your photo stays on your phone - it's never uploaded to just10minutes.app. You choose what you share.</p></div>
+ <div class="vidbox"><button id="vidBtn" class="btn wide">🎬 Make my video</button><p id="vidMsg" class="sub hidden"></p><canvas id="vidCanvas" width="720" height="1280" class="hidden"></canvas><video id="vidOut" class="hidden" controls playsinline></video><div id="vidAct" class="row hidden"><button id="vidShare" class="btn sm">📣 Share video</button><button id="vidSave" class="btn sm ghost">Save video</button></div><p class="phnote">🔒 Your video is made on your phone and never uploaded.</p></div>
+ <p class="shl">1-tap share (your win + a challenge link):</p><div id="shareRow" class="shrow"></div><p id="igTip" class="cheer hidden">Image saved, post it to your story 📸</p><button id="chalBtn" class="btn ghost wide">🤝 Challenge a friend</button>
+ <button class="btn ghost wide" id="againBtn">Another 10?</button><button class="btn ghost wide" data-go="home">Home</button>
+</section>
+<section id="v-badges" class="view hidden"><button class="back" data-go="home">‹ Back</button><h1>🏅 Badges</h1><section id="lvlCard" class="card lvl"></section><p class="sub" id="bSub"></p><div id="bGrid" class="bgrid"></div><canvas id="bCard" width="1080" height="1080" class="hidden"></canvas><div id="bShare" class="hidden"><p class="shl">Share this badge:</p><div id="bRow" class="shrow"></div><div class="row"><button id="bShareBtn" class="btn">📣 Share</button><button id="bDl" class="btn ghost">Save image</button></div></div></section>
+<section id="v-group" class="view hidden"><button class="back" data-go="home">‹ Back</button><div id="gView"></div><p class="safety">Nicknames are public to anyone with the link. Keep it friendly. Move at your own pace, not medical advice.</p></section>
+
+<div id="pick" class="pick hidden"><input id="pSearch" type="search" placeholder="Search this mix…"><div id="pList" class="slist"></div></div>
+</main>
+<div id="toast" class="toast hidden"></div><div id="mini" class="mini hidden"><button id="mFav" aria-label="favourite">♡</button><span id="mT" class="mt"></span><button id="mPrev" aria-label="previous">⏮</button><button id="mPlay" aria-label="play/pause">▶</button><button id="mNext" aria-label="next">⏭</button><button id="mShuf" aria-label="shuffle">🔀</button></div>
+<footer>© just10minutes.app · <a href="/playlists/">Playlists</a> · <a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a><br><small>Sister app: <a href="https://mentalhealthmusic.app/" rel="noopener">mentalhealthmusic.app</a> (calm music) · <a href="https://radios.place/calm/?utm_source=just10minutes.app" rel="noopener">📻 radios.place</a> (live radio)</small><br><small>Move at your own pace. Stop if anything hurts. Not medical advice.</small><div class="bmc-support" style="text-align:center;font-size:13px;padding:10px 0;opacity:.8"><a href="https://buymeacoffee.com/aussieloo" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">☕ Support us</a></div></footer>
+<script src="/app.js?v=15"></script>
+<script>/* Support prompt: after ~70% scroll or 90s on page; max once/7 days; Not now hides 21 days. No tracking. */
+(function(){var D=document,K='site_bmc',t0=Date.now(),done=0;
+function g(){try{return JSON.parse(localStorage.getItem(K))||{}}catch(e){return{}}}
+function s(o){try{localStorage.setItem(K,JSON.stringify(o))}catch(e){}}
+function ok(){var st=g(),n=Date.now();if(st.nn&&n-st.nn<18144e5)return false;if(st.last&&n-st.last<6048e5)return false;return !done}
+function show(){if(!ok()||!D.body)return;done=1;var st=g();st.last=Date.now();s(st);
+var c=D.createElement('div');c.id='site-bmc';c.setAttribute('role','dialog');c.setAttribute('aria-label','Support this site');
+c.style.cssText='position:fixed;left:12px;top:12px;z-index:99999;max-width:260px;background:#fff;color:#222;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.18);padding:10px 12px;font:13px/1.4 system-ui,sans-serif';
+c.innerHTML='<div>☕ <b>Find this useful?</b> A coffee helps keep it free.</div><div style="margin-top:8px;display:flex;gap:8px"><a href="https://buymeacoffee.com/aussieloo" target="_blank" rel="noopener" style="background:#FFDD00;color:#000;padding:5px 11px;border-radius:8px;text-decoration:none;font-weight:600">Support</a><button type="button" style="background:none;border:1px solid #ccc;border-radius:8px;padding:5px 11px;cursor:pointer;color:#444">Not now</button></div>';
+c.querySelector('button').onclick=function(){var st=g();st.nn=Date.now();s(st);c.remove()};c.querySelector('a').onclick=function(){setTimeout(function(){c.remove()},300)};
+D.body.appendChild(c)}
+function sc(){var h=D.documentElement,m=h.scrollHeight-h.clientHeight;if(m>200&&(h.scrollTop||D.body.scrollTop)/m>=.7&&Date.now()-t0>8000)show()}
+window.addEventListener('scroll',sc,{passive:true});setTimeout(show,90000);})();
+</script><script defer src="/aw-still-listen.js"></script></body></html>

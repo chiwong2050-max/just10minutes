@@ -1,0 +1,7 @@
+(()=>{const $=s=>document.querySelector(s),R=[...document.querySelectorAll('#plList .song')],au=new Audio();let i=-1;
+/* aw-play-beacon-20261111 */function awPlayHit(id){try{var i=new Image();i.referrerPolicy='origin';i.src='/aw-play.gif?u='+encodeURIComponent(id||'')+'&_='+Date.now()}catch(e){}}
+function play(n){i=(n+R.length)%R.length;const r=R[i];au.src=r.dataset.a;au.play().catch(()=>{});try{awPlayHit((r.querySelector('.st')&&r.querySelector('.st').textContent)||r.dataset.a)}catch(e){}R.forEach(x=>x.classList.toggle('playing',x==r));$('#mini').classList.remove('hidden');$('#mT').textContent=r.querySelector('.st').textContent;
+ if('mediaSession'in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:$('#mT').textContent,artist:'Just 10 Minutes',album:document.querySelector('h1').textContent,artwork:[{src:'/icon-512.png',sizes:'512x512',type:'image/png'}]});['nexttrack','previoustrack'].forEach((a,k)=>{try{navigator.mediaSession.setActionHandler(a,()=>play(i+(k?-1:1)))}catch(e){}})}}
+R.forEach((r,n)=>r.onclick=()=>play(n));$('#plAll').onclick=()=>play(0);au.onended=()=>play(i+1);au.onerror=()=>setTimeout(()=>play(i+1),400);
+const ui=()=>$('#mPlay').textContent=au.paused?'▶':'❚❚';au.onplay=au.onpause=ui;$('#mPlay').onclick=()=>au.paused?au.play():au.pause();$('#mNext').onclick=()=>play(i+1);$('#mPrev').onclick=()=>play(i-1)})();
+(function(){if(window.AWStillListen)return;var s=document.createElement('script');s.src='/aw-still-listen.js';s.defer=true;document.head.appendChild(s);})();

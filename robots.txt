@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /a/
+Sitemap: https://just10minutes.app/sitemap.xml
+Sitemap: https://just10minutes.app/cards/sitemap.xml

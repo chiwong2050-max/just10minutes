@@ -40,7 +40,7 @@ button.pill{border:0;cursor:pointer;font:inherit;margin-right:4px}
 .inst{position:relative;padding-right:36px}.inst .x{position:absolute;right:8px;top:8px;border:0;background:none;font-size:18px;cursor:pointer}
 .sleep{align-items:center;flex-wrap:wrap;gap:6px;font-size:14px}.sleep .on{background:#ff6b35;color:#fff}
 
-@media(max-width:420px){.top .logo{font-size:15px;white-space:nowrap}.top .pill{padding:4px 7px;font-size:13px}.tabs .tab{padding:5px 8px;font-size:13px}}
+@media(max-width:430px){.top{flex-wrap:wrap;gap:4px}.top .logo{font-size:15px;white-space:nowrap}.top .pill{padding:4px 7px;font-size:13px}.tabs .tab{padding:5px 8px;font-size:13px}}
 .crumb{font-size:13px;margin:6px 0}.plidx{list-style:none;padding:0}.plidx li{background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0}a.btn.start{display:block;text-align:center;text-decoration:none;margin:12px 0}
 
 .phbox{margin:14px 0;padding:12px;border:2px dashed #ffb4a0;border-radius:16px}.phbox label{cursor:pointer}.phnote{font-size:13px;margin:8px 0 0;opacity:.85}
@@ -52,3 +52,18 @@ button.pill{border:0;cursor:pointer;font:inherit;margin-right:4px}
 .lvp{margin-right:6px}.land{text-align:center;border:3px solid #ff2d75}.land h1{font-size:1.5rem;margin:.2em 0 .5em}.lcard{background:linear-gradient(135deg,#ff6b35,#ff2d75);color:#fff;border-radius:18px;padding:18px;margin-bottom:12px}.le{font-size:64px}.lcard p{font-weight:700;font-size:1.15rem;margin:.4em 0}.lcap{display:inline-block;background:rgba(0,0,0,.25);border-radius:20px;padding:6px 14px;font-style:italic;font-weight:700}.lgo{font-size:1.3rem;padding:18px;margin-bottom:8px}
 .nudge{border:2px dashed #ffb300;text-align:center}.nudge .row{justify-content:center}.lvl{text-align:center}.lvbig{font-size:64px}.xpbar{height:14px;background:#eee;border-radius:8px;overflow:hidden;margin:8px 0}.xpbar i{display:block;height:100%;background:linear-gradient(90deg,#ffb300,#ff2d75)}.frn{font-weight:700}
 .pulse{animation:pu .6s 4}@keyframes pu{50%{transform:scale(1.08)}}
+
+/* ported from the old Anything build: menu, weekly plan, progress, daily line */
+.menu{display:flex;flex-wrap:wrap;gap:6px;max-width:520px;margin:0 auto;padding:0 16px 10px}
+.menu button{border:2px solid #ffd9c6;background:#fff;border-radius:20px;padding:8px 12px;font-size:14px;font-weight:600;cursor:pointer;color:#2b2118}
+.menu button:active{transform:scale(.97)}.menu .mclose{border-color:transparent;background:#ffe1d3;color:#6b5a4c;font-weight:500}
+.prow{margin-top:10px}.prow h3{margin:0 0 6px;font-size:15px;display:flex;align-items:center;gap:6px}
+.wrap{display:flex;flex-wrap:wrap;gap:6px}
+.pchip{border:2px solid #ffd9c6;background:#fff;border-radius:20px;padding:7px 11px;font-size:13px;font-weight:600;cursor:pointer;color:#2b2118}
+.pchip.on{background:#ff6b35;color:#fff;border-color:#ff6b35}
+#planTime{padding:8px 10px;border-radius:12px;border:2px solid #ffd9c6;font:inherit;background:#fff}
+#pgStats{grid-template-columns:repeat(2,1fr);gap:10px}
+.hgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:6px 0 4px}
+.hc{aspect-ratio:1;border-radius:5px;background:#ffe1d3}.hc.on{background:#ff6b35}.hc.fut{background:transparent;box-shadow:inset 0 0 0 1px #ffe1d3}
+.mtag{display:inline-block;background:#ffe1d3;border-radius:20px;padding:5px 10px;font-size:13px;font-weight:600}
+.motq{font-size:22px;font-weight:700;line-height:1.35;margin:8px 0}

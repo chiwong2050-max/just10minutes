@@ -39,7 +39,7 @@
 </section>
 <section id="v-prep" class="view hidden">
  <button class="back" data-go="home">‹ Back</button>
- <div id="chalPrep" class="challenge hidden"></div><div class="big-emoji" id="pEmoji"></div><h1 id="pTitle"></h1>
+ <div id="chalPrep" class="challenge hidden"></div><div class="big-emoji" id="pEmoji"></div><h2 id="pTitle" class="view-title"></h2>
  <ol id="pTips" class="tips"></ol>
  <h2>How do you feel right now?</h2><div class="moods" id="moodBefore"></div>
  <h2>How long?</h2><div class="seg" id="durSeg"><button data-d="1">1</button><button data-d="2">2</button><button data-d="3">3</button><button data-d="5">5</button><button data-d="10" class="on">10</button><button data-d="15">15</button><button data-d="20">20</button><button data-d="30">30</button></div><h2>Music</h2><div class="seg" id="musicSeg"><button data-m="up" class="on">🎉 Upbeat</button><button data-m="calm">🌿 Calm</button><button data-m="none">🔇 None</button></div>
@@ -53,14 +53,14 @@
  <div id="endBox" class="hidden"><button id="moreBtn" class="btn start">Keep going +10<small>Same task, same music</small></button><button id="endDone" class="btn ghost wide">I'm done 🎉</button></div><div class="row" id="runCtl"><button id="pauseBtn" class="btn sm">Pause</button><button id="skipBtn" class="btn sm ghost">Next song</button><button id="pickBtn" class="btn sm ghost">🎵 Pick song</button><button id="doneBtn" class="btn sm ghost">Finish early</button></div>
 </section>
 <section id="v-music" class="view hidden">
- <h1>Music</h1><p class="sub">Just listen. No timer. Pick a mood, search, tap a song.</p>
+ <h2 class="view-title">Music</h2><p class="sub">Just listen. No timer. Pick a mood, search, tap a song.</p>
  <div id="mChips" class="chips"></div>
  <div class="custom"><input id="mSearch" type="search" placeholder="Search songs…"><button id="mShufAll" class="btn sm">🔀 Shuffle</button></div>
  <div class="row sleep"><span>😴 Sleep timer:</span><button data-s="0" class="btn sm ghost on">Off</button><button data-s="15" class="btn sm ghost">15m</button><button data-s="30" class="btn sm ghost">30m</button><button data-s="60" class="btn sm ghost">60m</button><span id="slLeft"></span></div><p id="mCount" class="sub"></p><div id="mList" class="slist"></div>
 </section>
 <section id="v-done" class="view hidden">
  <div id="nudge" class="card nudge hidden"><b>Share your win, earn a badge 🏅</b><p class="sub">Friends who tap your link get a 1-tap start. Totally optional.</p><div class="row"><button id="nudgeGo" class="btn sm">📣 Share it</button><button id="nudgeNo" class="btn ghost sm">Maybe later</button></div></div>
- <div class="big-emoji">🎉</div><h1>You did it!</h1><p class="sub" id="dSummary"></p>
+ <div class="big-emoji">🎉</div><h2 class="view-title">You did it!</h2><p class="sub" id="dSummary"></p>
  <h2>How do you feel now?</h2><div class="moods" id="moodAfter"></div>
  <p id="moodMsg" class="cheer"></p>
  <canvas id="card" width="1080" height="1080"></canvas>
@@ -71,11 +71,11 @@
  <p class="shl">1-tap share (your win + a challenge link):</p><div id="shareRow" class="shrow"></div><p id="igTip" class="cheer hidden">Image saved, post it to your story 📸</p><button id="chalBtn" class="btn ghost wide">🤝 Challenge a friend</button>
  <button class="btn ghost wide" id="againBtn">Another 10?</button><button class="btn ghost wide" data-go="home">Home</button>
 </section>
-<section id="v-badges" class="view hidden"><button class="back" data-go="home">‹ Back</button><h1>🏅 Badges</h1><section id="lvlCard" class="card lvl"></section><p class="sub" id="bSub"></p><div id="bGrid" class="bgrid"></div><canvas id="bCard" width="1080" height="1080" class="hidden"></canvas><div id="bShare" class="hidden"><p class="shl">Share this badge:</p><div id="bRow" class="shrow"></div><div class="row"><button id="bShareBtn" class="btn">📣 Share</button><button id="bDl" class="btn ghost">Save image</button></div></div></section>
+<section id="v-badges" class="view hidden"><button class="back" data-go="home">‹ Back</button><h2 class="view-title">🏅 Badges</h2><section id="lvlCard" class="card lvl"></section><p class="sub" id="bSub"></p><div id="bGrid" class="bgrid"></div><canvas id="bCard" width="1080" height="1080" class="hidden"></canvas><div id="bShare" class="hidden"><p class="shl">Share this badge:</p><div id="bRow" class="shrow"></div><div class="row"><button id="bShareBtn" class="btn">📣 Share</button><button id="bDl" class="btn ghost">Save image</button></div></div></section>
 <section id="v-group" class="view hidden"><button class="back" data-go="home">‹ Back</button><div id="gView"></div><p class="safety">Nicknames are public to anyone with the link. Keep it friendly. Move at your own pace, not medical advice.</p></section>
-<section id="v-plan" class="view hidden"><button class="back" data-go="home">‹ Back</button><h1>🗓️ Weekly plan</h1><p class="sub">Pick one small thing for each day. Miss a day? One grace day a week keeps your streak going.</p><section class="card" id="planToday"></section><section class="card" id="planDays"></section><section class="card"><h2>⏰ Reminder</h2><p class="sub">One gentle nudge a day, only on days you have picked. Permission is asked only when you tap.</p><div class="row"><input type="time" id="planTime" value="18:00"><button id="planSave" class="btn sm">Save plan</button><button id="planRemind" class="btn sm ghost">Remind me</button></div><p id="planRemMsg" class="cheer"></p></section></section>
-<section id="v-progress" class="view hidden"><button class="back" data-go="home">‹ Back</button><h1>📈 Progress</h1><p class="sub">Small steps add up. Here is the last few weeks.</p><section class="card"><div id="pgStats" class="stats"></div></section><section class="card"><h2>Last 6 weeks</h2><div id="pgGrid" class="hgrid"></div><p class="sub">Each square is a day. Filled means you did your 10 minutes.</p></section><section class="card"><h2>How you felt after</h2><div id="pgMood"></div></section></section>
-<section id="v-motivation" class="view hidden"><button class="back" data-go="home">‹ Back</button><h1>💬 Daily line</h1><p class="sub">One line for today. The same for everyone, every day.</p><section class="card" id="motToday"></section><h2>Earlier lines</h2><div id="motPast"></div><div class="row" id="motPages"></div></section>
+<section id="v-plan" class="view hidden"><button class="back" data-go="home">‹ Back</button><h2 class="view-title">🗓️ Weekly plan</h2><p class="sub">Pick one small thing for each day. Miss a day? One grace day a week keeps your streak going.</p><section class="card" id="planToday"></section><section class="card" id="planDays"></section><section class="card"><h2>⏰ Reminder</h2><p class="sub">One gentle nudge a day, only on days you have picked. Permission is asked only when you tap.</p><div class="row"><input type="time" id="planTime" value="18:00"><button id="planSave" class="btn sm">Save plan</button><button id="planRemind" class="btn sm ghost">Remind me</button></div><p id="planRemMsg" class="cheer"></p></section></section>
+<section id="v-progress" class="view hidden"><button class="back" data-go="home">‹ Back</button><h2 class="view-title">📈 Progress</h2><p class="sub">Small steps add up. Here is the last few weeks.</p><section class="card"><div id="pgStats" class="stats"></div></section><section class="card"><h2>Last 6 weeks</h2><div id="pgGrid" class="hgrid"></div><p class="sub">Each square is a day. Filled means you did your 10 minutes.</p></section><section class="card"><h2>How you felt after</h2><div id="pgMood"></div></section></section>
+<section id="v-motivation" class="view hidden"><button class="back" data-go="home">‹ Back</button><h2 class="view-title">💬 Daily line</h2><p class="sub">One line for today. The same for everyone, every day.</p><section class="card" id="motToday"></section><h2>Earlier lines</h2><div id="motPast"></div><div class="row" id="motPages"></div></section>
 
 <div id="pick" class="pick hidden"><input id="pSearch" type="search" placeholder="Search this mix…"><div id="pList" class="slist"></div></div>
 </main>

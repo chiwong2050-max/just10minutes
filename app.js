@@ -186,7 +186,7 @@ async function openGroup(id){show('group');const v=$('#gView');v.innerHTML='<p c
  const me=GR().find(x=>x.id==id),u='https://just10minutes.app/?g='+id,dd=Math.min(g.days,Math.floor((Date.now()/1e3-g.created)/86400)+1);
  v.innerHTML=`<h2 class="view-title">👥 ${esc(g.name)}</h2><p class="sub">Goal: ${g.goal} minutes a day for ${g.days} days · Day ${dd} of ${g.days}</p>
  <div class="stats"><div><b>${g.total}</b><small>group minutes</small></div><div><b>${g.members.length}</b><small>members</small></div><div><b>${g.today}</b><small>moved today</small></div></div>
- ${me?'':`<div class="card gform"><h2>Join this group</h2><input id="jNick" maxlength="20" placeholder="Your nickname (no real names needed)"><button id="jGo" class="btn wide">Join</button><p id="jErr" class="cheer"></p></div>`}
+ ${me?'':`<div class="card gform"><h2>Join this group</h2><input id="jNick" maxlength="20" placeholder="Your nickname (no real names needed)" aria-label="Your nickname"><button id="jGo" class="btn wide">Join</button><p id="jErr" class="cheer"></p></div>`}
  <h2>Leaderboard</h2><ol class="lb">${g.members.map(m=>`<li${me&&me.mid==m.id?' class="me"':''}><span>${esc(m.nick)}</span><b>${m.min} min</b><small>${m.days} days</small><button class="rep" data-m="${m.id}" title="Report nickname" aria-label="report">⚑</button></li>`).join('')||'<p class="sub">No one yet. Be first!</p>'}</ol>
  ${me?'<button class="btn start" id="gDo">Do my 10 now<small>It counts for the group automatically</small></button>':''}
  <p class="shl">Invite people (1 tap):</p><div class="shrow">${links(`Join our group "${g.name}" on Just 10 Minutes: ${g.goal} minutes a day, together 💪`,u)}</div>

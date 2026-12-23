@@ -1,0 +1,487 @@
+{
+ "app": "just10minutes",
+ "generated_at": "2026-12-23T12:53:08+11:00",
+ "note": "Curated by OVH2 video-curator. Every video verified embeddable + public + topic-matched. Use lite click-to-play youtube-nocookie embeds.",
+ "sections": {
+  "calm": {
+   "label": "Calm & relaxation",
+   "path": "/?topic=calm",
+   "videos": [
+    {
+     "id": "ZToicYcHIOU",
+     "title": "Daily Calm | 10 Minute Mindfulness Meditation | Be Present",
+     "channel": "Calm",
+     "duration_s": 630,
+     "watch_url": "https://www.youtube.com/watch?v=ZToicYcHIOU",
+     "embed_url": "https://www.youtube-nocookie.com/embed/ZToicYcHIOU",
+     "thumb": "https://i.ytimg.com/vi/ZToicYcHIOU/hqdefault.jpg"
+    },
+    {
+     "id": "Xl_B45DpMLU",
+     "title": "Daily Calm | 10 Minute Mindfulness Meditation | Self Soothing",
+     "channel": "Calm",
+     "duration_s": 608,
+     "watch_url": "https://www.youtube.com/watch?v=Xl_B45DpMLU",
+     "embed_url": "https://www.youtube-nocookie.com/embed/Xl_B45DpMLU",
+     "thumb": "https://i.ytimg.com/vi/Xl_B45DpMLU/hqdefault.jpg"
+    },
+    {
+     "id": "bG3AcN-XOrw",
+     "title": "10 Min Guided Meditation For Sleep & Relaxation | Fall Asleep Fast With Soothing Rain Sounds",
+     "channel": "Boho Beautiful Yoga",
+     "duration_s": 723,
+     "watch_url": "https://www.youtube.com/watch?v=bG3AcN-XOrw",
+     "embed_url": "https://www.youtube-nocookie.com/embed/bG3AcN-XOrw",
+     "thumb": "https://i.ytimg.com/vi/bG3AcN-XOrw/hqdefault.jpg"
+    },
+    {
+     "id": "ZgPHetPG4MY",
+     "title": "10 Minute Meditation for Before You Sleep",
+     "channel": "Great Meditation",
+     "duration_s": 599,
+     "watch_url": "https://www.youtube.com/watch?v=ZgPHetPG4MY",
+     "embed_url": "https://www.youtube-nocookie.com/embed/ZgPHetPG4MY",
+     "thumb": "https://i.ytimg.com/vi/ZgPHetPG4MY/hqdefault.jpg"
+    },
+    {
+     "id": "lVx3mFxML80",
+     "title": "Daily Calm | 10 Minute Mindfulness Meditation | Present",
+     "channel": "Calm",
+     "duration_s": 630,
+     "watch_url": "https://www.youtube.com/watch?v=lVx3mFxML80",
+     "embed_url": "https://www.youtube-nocookie.com/embed/lVx3mFxML80",
+     "thumb": "https://i.ytimg.com/vi/lVx3mFxML80/hqdefault.jpg"
+    },
+    {
+     "id": "H_uc-uQ3Nkc",
+     "title": "10 Minute Meditation to Release Stress & Anxiety | Total Body Relaxation",
+     "channel": "Lavendaire",
+     "duration_s": 610,
+     "watch_url": "https://www.youtube.com/watch?v=H_uc-uQ3Nkc",
+     "embed_url": "https://www.youtube-nocookie.com/embed/H_uc-uQ3Nkc",
+     "thumb": "https://i.ytimg.com/vi/H_uc-uQ3Nkc/hqdefault.jpg"
+    }
+   ]
+  },
+  "mindfulness": {
+   "label": "Mindfulness",
+   "path": "/?topic=mindfulness",
+   "videos": [
+    {
+     "id": "ZToicYcHIOU",
+     "title": "Daily Calm | 10 Minute Mindfulness Meditation | Be Present",
+     "channel": "Calm",
+     "duration_s": 630,
+     "watch_url": "https://www.youtube.com/watch?v=ZToicYcHIOU",
+     "embed_url": "https://www.youtube-nocookie.com/embed/ZToicYcHIOU",
+     "thumb": "https://i.ytimg.com/vi/ZToicYcHIOU/hqdefault.jpg"
+    },
+    {
+     "id": "O-6f5wQXSu8",
+     "title": "10-Minute Meditation For Anxiety | Goodful",
+     "channel": "Goodful",
+     "duration_s": 621,
+     "watch_url": "https://www.youtube.com/watch?v=O-6f5wQXSu8",
+     "embed_url": "https://www.youtube-nocookie.com/embed/O-6f5wQXSu8",
+     "thumb": "https://i.ytimg.com/vi/O-6f5wQXSu8/hqdefault.jpg"
+    },
+    {
+     "id": "6p_yaNFSYao",
+     "title": "Mindfulness Meditation - Guided 10 Minutes",
+     "channel": "The Honest Guys - Meditations - Relaxation",
+     "duration_s": 588,
+     "watch_url": "https://www.youtube.com/watch?v=6p_yaNFSYao",
+     "embed_url": "https://www.youtube-nocookie.com/embed/6p_yaNFSYao",
+     "thumb": "https://i.ytimg.com/vi/6p_yaNFSYao/hqdefault.jpg"
+    },
+    {
+     "id": "FGO8IWiusJo",
+     "title": "Guided Morning Meditation | 10 Minutes To Start Every Day Perfectly ☮",
+     "channel": "Boho Beautiful Yoga",
+     "duration_s": 635,
+     "watch_url": "https://www.youtube.com/watch?v=FGO8IWiusJo",
+     "embed_url": "https://www.youtube-nocookie.com/embed/FGO8IWiusJo",
+     "thumb": "https://i.ytimg.com/vi/FGO8IWiusJo/hqdefault.jpg"
+    },
+    {
+     "id": "syx3a1_LeFo",
+     "title": "Daily Calm | 10 Minute Mindfulness Meditation | Letting Go",
+     "channel": "Calm",
+     "duration_s": 635,
+     "watch_url": "https://www.youtube.com/watch?v=syx3a1_LeFo",
+     "embed_url": "https://www.youtube-nocookie.com/embed/syx3a1_LeFo",
+     "thumb": "https://i.ytimg.com/vi/syx3a1_LeFo/hqdefault.jpg"
+    },
+    {
+     "id": "uTN29kj7e-w",
+     "title": "10 MIN Guided Meditation To Clear Your Mind & Start New Positive Habits",
+     "channel": "Boho Beautiful Yoga",
+     "duration_s": 718,
+     "watch_url": "https://www.youtube.com/watch?v=uTN29kj7e-w",
+     "embed_url": "https://www.youtube-nocookie.com/embed/uTN29kj7e-w",
+     "thumb": "https://i.ytimg.com/vi/uTN29kj7e-w/hqdefault.jpg"
+    }
+   ]
+  },
+  "focus": {
+   "label": "Focus & study",
+   "path": "/?topic=focus",
+   "videos": [
+    {
+     "id": "geyBSrgLazE",
+     "title": "10 Minute Timer With Relaxing Lo-Fi Music for Focus & Study | Classroom Timer",
+     "channel": "Chill Countdown Timers",
+     "duration_s": 605,
+     "watch_url": "https://www.youtube.com/watch?v=geyBSrgLazE",
+     "embed_url": "https://www.youtube-nocookie.com/embed/geyBSrgLazE",
+     "thumb": "https://i.ytimg.com/vi/geyBSrgLazE/hqdefault.jpg"
+    },
+    {
+     "id": "oL6ZoPSD-fM",
+     "title": "10-Minute POWER NAP for Energy and Focus: The Best Binaural Beats",
+     "channel": "Jody Hatton's Videos",
+     "duration_s": 643,
+     "watch_url": "https://www.youtube.com/watch?v=oL6ZoPSD-fM",
+     "embed_url": "https://www.youtube-nocookie.com/embed/oL6ZoPSD-fM",
+     "thumb": "https://i.ytimg.com/vi/oL6ZoPSD-fM/hqdefault.jpg"
+    },
+    {
+     "id": "ausxoXBrmWs",
+     "title": "10 Minute Guided Meditation for Focus",
+     "channel": "Declutter The Mind",
+     "duration_s": 641,
+     "watch_url": "https://www.youtube.com/watch?v=ausxoXBrmWs",
+     "embed_url": "https://www.youtube-nocookie.com/embed/ausxoXBrmWs",
+     "thumb": "https://i.ytimg.com/vi/ausxoXBrmWs/hqdefault.jpg"
+    },
+    {
+     "id": "36U9l1L-lDI",
+     "title": "10 Minute Timer 🐱 Chill lofi timer for study",
+     "channel": "Milli Lofi Timer",
+     "duration_s": 607,
+     "watch_url": "https://www.youtube.com/watch?v=36U9l1L-lDI",
+     "embed_url": "https://www.youtube-nocookie.com/embed/36U9l1L-lDI",
+     "thumb": "https://i.ytimg.com/vi/36U9l1L-lDI/hqdefault.jpg"
+    },
+    {
+     "id": "bU1YyT9a9G0",
+     "title": "40Hz Binaural Beats 10 Minutes for Intense  Focus",
+     "channel": "Sounds to Success",
+     "duration_s": 600,
+     "watch_url": "https://www.youtube.com/watch?v=bU1YyT9a9G0",
+     "embed_url": "https://www.youtube-nocookie.com/embed/bU1YyT9a9G0",
+     "thumb": "https://i.ytimg.com/vi/bU1YyT9a9G0/hqdefault.jpg"
+    },
+    {
+     "id": "KNdjMEcG0mw",
+     "title": "10 Minute Relaxing Timer | Study Break, Anxiety Release,  Sleep | Soft Ambient Music",
+     "channel": "Chill Countdown Timers",
+     "duration_s": 615,
+     "watch_url": "https://www.youtube.com/watch?v=KNdjMEcG0mw",
+     "embed_url": "https://www.youtube-nocookie.com/embed/KNdjMEcG0mw",
+     "thumb": "https://i.ytimg.com/vi/KNdjMEcG0mw/hqdefault.jpg"
+    }
+   ]
+  },
+  "motivation": {
+   "label": "Daily motivation",
+   "path": "/?topic=motivation",
+   "videos": [
+    {
+     "id": "EpOMk1jOzgk",
+     "title": "WATCH THIS EVERY DAY - Motivational video By Dr. Joe Dispenza",
+     "channel": "Mind Motivation Coaching",
+     "duration_s": 800,
+     "watch_url": "https://www.youtube.com/watch?v=EpOMk1jOzgk",
+     "embed_url": "https://www.youtube-nocookie.com/embed/EpOMk1jOzgk",
+     "thumb": "https://i.ytimg.com/vi/EpOMk1jOzgk/hqdefault.jpg"
+    },
+    {
+     "id": "iuCJ6JVnrt0",
+     "title": "10 Minutes to Start Your Day Right! - POSITIVE MORNING MOTIVATION",
+     "channel": "Mind Motivation Coaching",
+     "duration_s": 638,
+     "watch_url": "https://www.youtube.com/watch?v=iuCJ6JVnrt0",
+     "embed_url": "https://www.youtube-nocookie.com/embed/iuCJ6JVnrt0",
+     "thumb": "https://i.ytimg.com/vi/iuCJ6JVnrt0/hqdefault.jpg"
+    },
+    {
+     "id": "OhvlL6SSnCA",
+     "title": "10 Minutes to Start Your Day Right! - MORNING MOTIVATION | Motivational Speech 2022",
+     "channel": "Motiversity",
+     "duration_s": 708,
+     "watch_url": "https://www.youtube.com/watch?v=OhvlL6SSnCA",
+     "embed_url": "https://www.youtube-nocookie.com/embed/OhvlL6SSnCA",
+     "thumb": "https://i.ytimg.com/vi/OhvlL6SSnCA/hqdefault.jpg"
+    },
+    {
+     "id": "6Jk0zgNmXZ4",
+     "title": "10 Minutes For The Next 10 Years Of Your Life! - POSITIVE MORNING MOTIVATION | Listen Every Day!",
+     "channel": "Motiversity",
+     "duration_s": 570,
+     "watch_url": "https://www.youtube.com/watch?v=6Jk0zgNmXZ4",
+     "embed_url": "https://www.youtube-nocookie.com/embed/6Jk0zgNmXZ4",
+     "thumb": "https://i.ytimg.com/vi/6Jk0zgNmXZ4/hqdefault.jpg"
+    },
+    {
+     "id": "gzPjH3Ts9uU",
+     "title": "EVERY SINGLE DAY MENTALITY, MAKE IT COUNT - Motivational Speech (Featuring Eric Thomas)",
+     "channel": "Motiversity",
+     "duration_s": 533,
+     "watch_url": "https://www.youtube.com/watch?v=gzPjH3Ts9uU",
+     "embed_url": "https://www.youtube-nocookie.com/embed/gzPjH3Ts9uU",
+     "thumb": "https://i.ytimg.com/vi/gzPjH3Ts9uU/hqdefault.jpg"
+    },
+    {
+     "id": "ajidUU1r3ps",
+     "title": "LISTEN TO THIS EVERY MORNING AND WIN THE DAY - Morning Motivation and POSITIVITY! Listen Every Day!",
+     "channel": "Motivation2Study",
+     "duration_s": 511,
+     "watch_url": "https://www.youtube.com/watch?v=ajidUU1r3ps",
+     "embed_url": "https://www.youtube-nocookie.com/embed/ajidUU1r3ps",
+     "thumb": "https://i.ytimg.com/vi/ajidUU1r3ps/hqdefault.jpg"
+    }
+   ]
+  },
+  "breathing": {
+   "label": "Breathing exercises",
+   "path": "/?topic=breathing",
+   "videos": [
+    {
+     "id": "tybOi4hjZFQ",
+     "title": "Guided Wim Hof Method Breathing",
+     "channel": "Wim Hof",
+     "duration_s": 660,
+     "watch_url": "https://www.youtube.com/watch?v=tybOi4hjZFQ",
+     "embed_url": "https://www.youtube-nocookie.com/embed/tybOi4hjZFQ",
+     "thumb": "https://i.ytimg.com/vi/tybOi4hjZFQ/hqdefault.jpg"
+    },
+    {
+     "id": "LiUnFJ8P4gM",
+     "title": "4-7-8 Calm Breathing Exercise | 10 Minutes of Deep Relaxation | Anxiety Relief | Pranayama Exercise",
+     "channel": "Hands-On Meditation",
+     "duration_s": 633,
+     "watch_url": "https://www.youtube.com/watch?v=LiUnFJ8P4gM",
+     "embed_url": "https://www.youtube-nocookie.com/embed/LiUnFJ8P4gM",
+     "thumb": "https://i.ytimg.com/vi/LiUnFJ8P4gM/hqdefault.jpg"
+    },
+    {
+     "id": "aXItOY0sLRY",
+     "title": "RELAX AND BREATHE: Do Nothing for 10 Minutes",
+     "channel": "The School of Self",
+     "duration_s": 600,
+     "watch_url": "https://www.youtube.com/watch?v=aXItOY0sLRY",
+     "embed_url": "https://www.youtube-nocookie.com/embed/aXItOY0sLRY",
+     "thumb": "https://i.ytimg.com/vi/aXItOY0sLRY/hqdefault.jpg"
+    },
+    {
+     "id": "VUjiXcfKBn8",
+     "title": "10 Minute Guided Breathing Meditation",
+     "channel": "Great Meditation",
+     "duration_s": 616,
+     "watch_url": "https://www.youtube.com/watch?v=VUjiXcfKBn8",
+     "embed_url": "https://www.youtube-nocookie.com/embed/VUjiXcfKBn8",
+     "thumb": "https://i.ytimg.com/vi/VUjiXcfKBn8/hqdefault.jpg"
+    },
+    {
+     "id": "dPfqMXjXImc",
+     "title": "Morning Breathing Exercises under 10 Minutes | Daily Pranayama Yoga | Saurabh Bothra Yoga",
+     "channel": "Saurabh Bothra",
+     "duration_s": 637,
+     "watch_url": "https://www.youtube.com/watch?v=dPfqMXjXImc",
+     "embed_url": "https://www.youtube-nocookie.com/embed/dPfqMXjXImc",
+     "thumb": "https://i.ytimg.com/vi/dPfqMXjXImc/hqdefault.jpg"
+    },
+    {
+     "id": "9Fp9AW57tYg",
+     "title": "478 Breathing Exercise 10 Minutes",
+     "channel": "Pocket Breath Coach - Luke Horton",
+     "duration_s": 601,
+     "watch_url": "https://www.youtube.com/watch?v=9Fp9AW57tYg",
+     "embed_url": "https://www.youtube-nocookie.com/embed/9Fp9AW57tYg",
+     "thumb": "https://i.ytimg.com/vi/9Fp9AW57tYg/hqdefault.jpg"
+    }
+   ]
+  },
+  "sleep": {
+   "label": "Wind down & sleep",
+   "path": "/?topic=sleep",
+   "videos": [
+    {
+     "id": "aEqlQvczMJQ",
+     "title": "10-Minute Meditation For Sleep | Goodful",
+     "channel": "Goodful",
+     "duration_s": 602,
+     "watch_url": "https://www.youtube.com/watch?v=aEqlQvczMJQ",
+     "embed_url": "https://www.youtube-nocookie.com/embed/aEqlQvczMJQ",
+     "thumb": "https://i.ytimg.com/vi/aEqlQvczMJQ/hqdefault.jpg"
+    },
+    {
+     "id": "bG3AcN-XOrw",
+     "title": "10 Min Guided Meditation For Sleep & Relaxation | Fall Asleep Fast With Soothing Rain Sounds",
+     "channel": "Boho Beautiful Yoga",
+     "duration_s": 723,
+     "watch_url": "https://www.youtube.com/watch?v=bG3AcN-XOrw",
+     "embed_url": "https://www.youtube-nocookie.com/embed/bG3AcN-XOrw",
+     "thumb": "https://i.ytimg.com/vi/bG3AcN-XOrw/hqdefault.jpg"
+    },
+    {
+     "id": "ZgPHetPG4MY",
+     "title": "10 Minute Meditation for Before You Sleep",
+     "channel": "Great Meditation",
+     "duration_s": 599,
+     "watch_url": "https://www.youtube.com/watch?v=ZgPHetPG4MY",
+     "embed_url": "https://www.youtube-nocookie.com/embed/ZgPHetPG4MY",
+     "thumb": "https://i.ytimg.com/vi/ZgPHetPG4MY/hqdefault.jpg"
+    },
+    {
+     "id": "Z-VYTUtBkps",
+     "title": "Guided Sleep Meditation to End Your Day",
+     "channel": "Great Meditation",
+     "duration_s": 627,
+     "watch_url": "https://www.youtube.com/watch?v=Z-VYTUtBkps",
+     "embed_url": "https://www.youtube-nocookie.com/embed/Z-VYTUtBkps",
+     "thumb": "https://i.ytimg.com/vi/Z-VYTUtBkps/hqdefault.jpg"
+    },
+    {
+     "id": "LWGSwfchz_A",
+     "title": "10-Minute Guided Sleep Meditation | SELF",
+     "channel": "SELF",
+     "duration_s": 570,
+     "watch_url": "https://www.youtube.com/watch?v=LWGSwfchz_A",
+     "embed_url": "https://www.youtube-nocookie.com/embed/LWGSwfchz_A",
+     "thumb": "https://i.ytimg.com/vi/LWGSwfchz_A/hqdefault.jpg"
+    },
+    {
+     "id": "_3fvhTO3pLM",
+     "title": "Wind Down Before Sleep Guided Meditation",
+     "channel": "Great Meditation",
+     "duration_s": 611,
+     "watch_url": "https://www.youtube.com/watch?v=_3fvhTO3pLM",
+     "embed_url": "https://www.youtube-nocookie.com/embed/_3fvhTO3pLM",
+     "thumb": "https://i.ytimg.com/vi/_3fvhTO3pLM/hqdefault.jpg"
+    }
+   ]
+  },
+  "stretch": {
+   "label": "Gentle stretch & movement",
+   "path": "/?topic=stretch",
+   "videos": [
+    {
+     "id": "4pKly2JojMw",
+     "title": "10 min Morning Yoga Full Body Stretch - Yoga with Kassandra",
+     "channel": "Yoga with Kassandra",
+     "duration_s": 656,
+     "watch_url": "https://www.youtube.com/watch?v=4pKly2JojMw",
+     "embed_url": "https://www.youtube-nocookie.com/embed/4pKly2JojMw",
+     "thumb": "https://i.ytimg.com/vi/4pKly2JojMw/hqdefault.jpg"
+    },
+    {
+     "id": "ihba9Lw0tv4",
+     "title": "10 Minute Morning Stretch for every day | Simple routine to wake up & feel good",
+     "channel": "Mady Morrison",
+     "duration_s": 693,
+     "watch_url": "https://www.youtube.com/watch?v=ihba9Lw0tv4",
+     "embed_url": "https://www.youtube-nocookie.com/embed/ihba9Lw0tv4",
+     "thumb": "https://i.ytimg.com/vi/ihba9Lw0tv4/hqdefault.jpg"
+    },
+    {
+     "id": "_9JZuOO9E_w",
+     "title": "10 Minute Evening Stretch for Beginners | Better Sleep & Relaxation",
+     "channel": "Mady Morrison",
+     "duration_s": 619,
+     "watch_url": "https://www.youtube.com/watch?v=_9JZuOO9E_w",
+     "embed_url": "https://www.youtube-nocookie.com/embed/_9JZuOO9E_w",
+     "thumb": "https://i.ytimg.com/vi/_9JZuOO9E_w/hqdefault.jpg"
+    },
+    {
+     "id": "lxuTCHJSers",
+     "title": "Full Body Stretch - 10 Minute Workout",
+     "channel": "Yoga With Adriene",
+     "duration_s": 713,
+     "watch_url": "https://www.youtube.com/watch?v=lxuTCHJSers",
+     "embed_url": "https://www.youtube-nocookie.com/embed/lxuTCHJSers",
+     "thumb": "https://i.ytimg.com/vi/lxuTCHJSers/hqdefault.jpg"
+    },
+    {
+     "id": "6bq2uUN-oSY",
+     "title": "10 Minute Morning Yoga Stretch | Gentle Yoga Practice All Levels",
+     "channel": "Jess Yoga",
+     "duration_s": 630,
+     "watch_url": "https://www.youtube.com/watch?v=6bq2uUN-oSY",
+     "embed_url": "https://www.youtube-nocookie.com/embed/6bq2uUN-oSY",
+     "thumb": "https://i.ytimg.com/vi/6bq2uUN-oSY/hqdefault.jpg"
+    },
+    {
+     "id": "wRAtVLgj-wU",
+     "title": "10 Minute Morning Yoga For Beginners Full Body Stretch",
+     "channel": "Yoga With Bird",
+     "duration_s": 610,
+     "watch_url": "https://www.youtube.com/watch?v=wRAtVLgj-wU",
+     "embed_url": "https://www.youtube-nocookie.com/embed/wRAtVLgj-wU",
+     "thumb": "https://i.ytimg.com/vi/wRAtVLgj-wU/hqdefault.jpg"
+    }
+   ]
+  },
+  "morning": {
+   "label": "Morning routine",
+   "path": "/?topic=morning",
+   "videos": [
+    {
+     "id": "FGO8IWiusJo",
+     "title": "Guided Morning Meditation | 10 Minutes To Start Every Day Perfectly ☮",
+     "channel": "Boho Beautiful Yoga",
+     "duration_s": 635,
+     "watch_url": "https://www.youtube.com/watch?v=FGO8IWiusJo",
+     "embed_url": "https://www.youtube-nocookie.com/embed/FGO8IWiusJo",
+     "thumb": "https://i.ytimg.com/vi/FGO8IWiusJo/hqdefault.jpg"
+    },
+    {
+     "id": "uTN29kj7e-w",
+     "title": "10 MIN Guided Meditation To Clear Your Mind & Start New Positive Habits",
+     "channel": "Boho Beautiful Yoga",
+     "duration_s": 718,
+     "watch_url": "https://www.youtube.com/watch?v=uTN29kj7e-w",
+     "embed_url": "https://www.youtube-nocookie.com/embed/uTN29kj7e-w",
+     "thumb": "https://i.ytimg.com/vi/uTN29kj7e-w/hqdefault.jpg"
+    },
+    {
+     "id": "cyMxWXlX9sU",
+     "title": "10 Minute Guided Meditation for Positive Energy, Peace & Light 🌤",
+     "channel": "Lavendaire",
+     "duration_s": 650,
+     "watch_url": "https://www.youtube.com/watch?v=cyMxWXlX9sU",
+     "embed_url": "https://www.youtube-nocookie.com/embed/cyMxWXlX9sU",
+     "thumb": "https://i.ytimg.com/vi/cyMxWXlX9sU/hqdefault.jpg"
+    },
+    {
+     "id": "OccjH_2ddQc",
+     "title": "10 Minute Morning Meditation for Clarity, Stability, and Presence | Goop",
+     "channel": "goop",
+     "duration_s": 622,
+     "watch_url": "https://www.youtube.com/watch?v=OccjH_2ddQc",
+     "embed_url": "https://www.youtube-nocookie.com/embed/OccjH_2ddQc",
+     "thumb": "https://i.ytimg.com/vi/OccjH_2ddQc/hqdefault.jpg"
+    },
+    {
+     "id": "-9KLB2HI9BI",
+     "title": "10 Minute Guided Meditation for Positivity, Gratitude & Joy ✨ Raise Your Vibration",
+     "channel": "Lavendaire",
+     "duration_s": 654,
+     "watch_url": "https://www.youtube.com/watch?v=-9KLB2HI9BI",
+     "embed_url": "https://www.youtube-nocookie.com/embed/-9KLB2HI9BI",
+     "thumb": "https://i.ytimg.com/vi/-9KLB2HI9BI/hqdefault.jpg"
+    },
+    {
+     "id": "wnusFbC0E80",
+     "title": "10 Minute Morning Meditation for Gratitude and Positivity to Start your Day | Mindful Movement",
+     "channel": "The Mindful Movement",
+     "duration_s": 598,
+     "watch_url": "https://www.youtube.com/watch?v=wnusFbC0E80",
+     "embed_url": "https://www.youtube-nocookie.com/embed/wnusFbC0E80",
+     "thumb": "https://i.ytimg.com/vi/wnusFbC0E80/hqdefault.jpg"
+    }
+   ]
+  }
+ }
+}

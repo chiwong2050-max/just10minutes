@@ -1,4 +1,4 @@
-const C='j10-v19',A=['/','/app.css?v=17','/app.js?v=16','/icon.svg','/manifest.webmanifest','/pl.js?v=1'];
+const C='j10-v20',A=['/','/app.css?v=18','/app.js?v=16','/icon.svg','/manifest.webmanifest','/pl.js?v=1','/sisters.js?v=1'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(A)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=C).map(x=>caches.delete(x)))));self.clients.claim()});
 // Network-first. /cards/ and server routes are never intercepted (no SPA fallback for them).
